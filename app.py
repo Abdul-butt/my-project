@@ -24,6 +24,20 @@ def teamsAPI():
 
     return team_dict
 
+def teamsAPI():
+    teams = list(set(list(matches['Team1']) + list(matches['Team2'])))
+    team_dict = {
+        'teams': teams
+    }
+
+    return team_dict
+def teamsAPI():
+    teams = list(set(list(matches['Team1']) + list(matches['Team2'])))
+    team_dict = {
+        'teams': teams
+    }
+
+    return team_dict
 
 
 
