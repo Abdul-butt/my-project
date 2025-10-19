@@ -23,14 +23,6 @@ def teamsAPI():
     }
 
     return team_dict
-def teamsAP3():
-    teams = list(set(list(matches['Team1']) + list(matches['Team2'])))
-    team_dict = {
-        'teams': teams
-    }
-
-    return team_dict
-
 def teamVteamAPI(team1,team2):
 
     valid_teams = list(set(list(matches['Team1']) + list(matches['Team2'])))
